@@ -1,0 +1,90 @@
+# ==================== DIRECTORY IGNORES ====================
+# Ignore these entire directories and their contents
+.vscode/
+Models/
+Results/
+out/
+__pycache__/
+.pytest_cache/
+.idea/
+
+# Ignore specific subdirectory in Models (checkpoints, temp files)
+Models/TMP/
+
+# ==================== FILE IGNORES ====================
+# Specific files to ignore
+dataset_annotations.csv
+
+# ==================== SYSTEM/TEMP FILES ====================
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+*.swp
+*.swo
+
+# ==================== PYTHON SPECIFIC ====================
+# Byte-compiled / optimized / DLL files
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ==================== LOG FILES ====================
+*.log
+*.sql
+*.sqlite
